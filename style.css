@@ -1,0 +1,978 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;500;600;700&display=swap');
+
+
+/* ======================================
+   GLOBAL SETTINGS
+   ====================================== */
+
+:root {
+    --wood: #a66a35;
+    --dark-wood: #75451f;
+    --parchment: #ffedc0;
+    --dark-parchment: #e5cf9e;
+    --green: #54843d;
+    --dark-green: #365b26;
+    --text: #654321;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+
+    padding: 30px 20px;
+
+    font-family: "Pixelify Sans", monospace;
+    color: var(--text);
+
+    background: linear-gradient(
+        180deg,
+        #9ed4e8 0%,
+        #c7e4ae 35%,
+        #91bd70 100%
+    );
+
+    background-attachment: fixed;
+
+    text-align: center;
+}
+
+
+/* ======================================
+   HEADER
+   ====================================== */
+
+header {
+    margin-bottom: 30px;
+}
+
+h1 {
+    font-size: clamp(48px, 8vw, 90px);
+
+    margin: 15px 0 0;
+
+    color: #75451f;
+
+    text-shadow:
+        3px 3px #ffdd88,
+        6px 6px #b98543;
+
+    letter-spacing: 2px;
+}
+
+.subtitle {
+    font-size: 22px;
+    margin: 12px 0;
+}
+
+h2 {
+    font-size: 32px;
+    margin: 15px 0 25px;
+}
+
+p {
+    font-size: 20px;
+}
+
+
+/* ======================================
+   MAIN PANELS
+   ====================================== */
+
+.panel {
+    max-width: 800px;
+
+    margin: 0 auto;
+
+    padding: 30px;
+
+    background: var(--parchment);
+
+    border: 5px solid var(--wood);
+    border-radius: 10px;
+
+    box-shadow:
+        0 6px var(--dark-wood),
+        0 12px 30px #365b2633;
+}
+
+
+/* ======================================
+   BUTTONS
+   ====================================== */
+
+button {
+    font-family: inherit;
+    font-size: 21px;
+
+    padding: 12px 22px;
+
+    background: var(--green);
+    color: #fff8df;
+
+    border: 3px solid var(--dark-green);
+    border-radius: 5px;
+
+    box-shadow: 0 4px var(--dark-green);
+
+    cursor: pointer;
+
+    transition:
+        background 0.15s,
+        transform 0.15s;
+}
+
+button:hover:not(:disabled) {
+    background: #699d4d;
+    transform: translateY(-2px);
+}
+
+button:active:not(:disabled) {
+    transform: translateY(3px);
+    box-shadow: 0 1px var(--dark-green);
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+button:focus-visible,
+input:focus-visible,
+summary:focus-visible {
+    outline: 3px solid #54843d;
+    outline-offset: 4px;
+}
+
+
+/* ======================================
+   AUDIO CONTROLS
+   ====================================== */
+
+.audio-controls {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+
+    margin-bottom: 25px;
+}
+
+.audio-controls button {
+    font-size: 15px;
+    padding: 7px 12px;
+
+    background: var(--parchment);
+    color: var(--text);
+
+    border-color: var(--wood);
+
+    box-shadow: 0 3px var(--dark-wood);
+}
+
+.audio-controls button:hover {
+    background: #fff7df;
+}
+
+
+/* ======================================
+   START SCREEN
+   ====================================== */
+
+.instructions {
+    margin: 25px auto;
+    padding: 15px;
+
+    background: #f2dda9;
+
+    border: 2px solid #c49a5b;
+    border-radius: 5px;
+}
+
+.instructions p {
+    margin: 8px 0;
+}
+
+.rarity-guide {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+
+    gap: 10px;
+
+    margin: 25px 0;
+}
+
+.rarity-guide div {
+    padding: 10px;
+
+    border: 2px solid;
+    border-radius: 4px;
+
+    font-size: 17px;
+}
+
+#start-game {
+    min-width: 220px;
+
+    font-size: 26px;
+
+    margin: 15px 0;
+}
+
+
+/* ======================================
+   GAME STATS
+   ====================================== */
+
+.game-stats {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 15px;
+
+    font-size: 22px;
+}
+
+#score {
+    color: var(--dark-green);
+    font-size: 27px;
+}
+
+
+/* ======================================
+   GAME PROGRESS BAR
+   ====================================== */
+
+.progress-track {
+    height: 14px;
+
+    margin: 15px 0 25px;
+
+    background: var(--dark-parchment);
+
+    border: 2px solid var(--wood);
+    border-radius: 4px;
+
+    overflow: hidden;
+}
+
+#progress-bar {
+    width: 0%;
+    height: 100%;
+
+    background: linear-gradient(
+        90deg,
+        #54843d,
+        #91bd70
+    );
+
+    transition: width 0.3s ease;
+}
+
+
+/* ======================================
+   COUNTDOWN TIMER
+   ====================================== */
+
+#timer-container {
+    margin: 20px auto 30px;
+    max-width: 450px;
+}
+
+#timer {
+    font-size: 54px;
+    font-weight: bold;
+
+    margin-bottom: 10px;
+}
+
+.timer-track {
+    height: 20px;
+
+    background: #ddc48e;
+
+    border: 3px solid var(--wood);
+    border-radius: 5px;
+
+    overflow: hidden;
+}
+
+#timer-bar {
+    width: 100%;
+    height: 100%;
+
+    transition:
+        width 0.08s linear,
+        background 0.3s ease;
+}
+
+#timer.safe {
+    color: #365b26;
+}
+
+#timer-bar.safe {
+    background: linear-gradient(
+        90deg,
+        #54843d,
+        #8fbd60
+    );
+}
+
+#timer.warning {
+    color: #b8860b;
+}
+
+#timer-bar.warning {
+    background: linear-gradient(
+        90deg,
+        #d4a017,
+        #f4cf52
+    );
+}
+
+#timer.danger {
+    color: #b33a3a;
+
+    animation: timerPulse 0.6s infinite alternate;
+}
+
+#timer-bar.danger {
+    background: linear-gradient(
+        90deg,
+        #b33a3a,
+        #e76b57
+    );
+}
+
+
+/* ======================================
+   QUESTION
+   ====================================== */
+
+#question {
+    font-size: clamp(25px, 4vw, 34px);
+
+    line-height: 1.35;
+
+    margin: 25px 0;
+}
+
+
+/* ======================================
+   ANSWER FORM
+   ====================================== */
+
+#answer-form {
+    display: flex;
+    justify-content: center;
+
+    gap: 12px;
+
+    margin: 25px auto 15px;
+}
+
+input {
+    font-family: inherit;
+    font-size: 23px;
+
+    min-width: 0;
+    width: 100%;
+
+    padding: 13px 15px;
+
+    background: #fff9e9;
+    color: var(--text);
+
+    border: 3px solid var(--wood);
+    border-radius: 5px;
+}
+
+input::placeholder {
+    color: #aa9475;
+}
+
+input:focus {
+    border-color: var(--green);
+}
+
+input:disabled {
+    background: #e8dcc0;
+    opacity: 0.7;
+}
+
+
+/* ======================================
+   FEEDBACK
+   ====================================== */
+
+#feedback {
+    min-height: 30px;
+
+    font-size: 24px;
+    font-weight: bold;
+
+    margin: 20px 0;
+}
+
+.incorrect {
+    color: #b33a3a;
+}
+
+.copper-feedback {
+    color: #a65e2e;
+}
+
+.iron-feedback {
+    color: #596875;
+}
+
+.gold-feedback {
+    color: #946600;
+}
+
+.iridium-feedback {
+    color: #793cb5;
+}
+
+.stardellion-feedback {
+    color: #a67500;
+
+    text-shadow: 1px 1px #fff0a0;
+
+    animation: celebration 0.5s ease-out;
+}
+
+.shake {
+    animation: shakeInput 0.35s ease;
+}
+
+
+/* ======================================
+   ANSWER CARDS
+   ====================================== */
+
+#guesses {
+    list-style: none;
+
+    max-width: 550px;
+
+    margin: 20px auto;
+    padding: 0;
+}
+
+.answer-card {
+    padding: 18px;
+
+    margin-bottom: 15px;
+
+    text-align: left;
+
+    border: 3px solid;
+    border-radius: 6px;
+
+    animation: revealAnswer 0.3s ease-out;
+}
+
+.answer-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 10px;
+}
+
+.rarity-label {
+    font-size: 17px;
+    font-weight: bold;
+
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.points-label {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.answer-name {
+    font-size: 30px;
+    font-weight: bold;
+}
+
+
+/* ======================================
+   COPPER
+   ====================================== */
+
+.copper {
+    background: linear-gradient(
+        135deg,
+        #f5dfc9,
+        #e9b88e
+    );
+
+    border-color: #b87333;
+    color: #85471e;
+}
+
+.answer-card.copper {
+    box-shadow: 0 4px #8c5429;
+}
+
+
+/* ======================================
+   IRON
+   ====================================== */
+
+.iron {
+    background: linear-gradient(
+        135deg,
+        #f0f2f4,
+        #cbd2d9
+    );
+
+    border-color: #87939e;
+    color: #475569;
+}
+
+.answer-card.iron {
+    box-shadow: 0 4px #66717c;
+}
+
+
+/* ======================================
+   GOLD
+   ====================================== */
+
+.gold {
+    background: linear-gradient(
+        135deg,
+        #fff5c2,
+        #f3d46b
+    );
+
+    border-color: #d4a017;
+    color: #896000;
+}
+
+.answer-card.gold {
+    box-shadow: 0 4px #a77b12;
+}
+
+
+/* ======================================
+   IRIDIUM
+   ====================================== */
+
+.iridium {
+    background: linear-gradient(
+        135deg,
+        #f0ddff,
+        #c8a1ef
+    );
+
+    border-color: #9662c4;
+    color: #63328e;
+}
+
+.answer-card.iridium {
+    box-shadow:
+        0 4px #70409d,
+        0 0 15px #a66be666;
+}
+
+
+/* ======================================
+   STARDELLION
+   ====================================== */
+
+.stardellion {
+    background: linear-gradient(
+        120deg,
+        #ffdf75,
+        #fffbe0,
+        #ffd45c,
+        #fffbe0
+    );
+
+    border-color: #dba42a;
+    color: #946000;
+}
+
+.answer-card.stardellion {
+    background-size: 300% 300%;
+
+    box-shadow:
+        0 4px #b8860b,
+        0 0 25px #ffd70088;
+
+    animation:
+        revealAnswer 0.4s ease-out,
+        goldenShimmer 3s ease infinite;
+}
+
+.stardellion .rarity-label::before {
+    content: "✦ ";
+}
+
+.stardellion .rarity-label::after {
+    content: " ✦";
+}
+
+
+/* ======================================
+   NEXT QUESTION BUTTON
+   ====================================== */
+
+#next-question {
+    min-width: 220px;
+
+    margin: 15px auto;
+}
+
+
+/* ======================================
+   RESULTS SCREEN
+   ====================================== */
+
+.score-label {
+    letter-spacing: 3px;
+
+    font-size: 18px;
+    margin-bottom: 0;
+}
+
+#final-score {
+    font-size: 90px;
+    font-weight: bold;
+
+    color: var(--dark-green);
+
+    text-shadow: 4px 4px #e8bb70;
+
+    margin: 5px 0;
+}
+
+#result-summary {
+    font-size: 23px;
+}
+
+#play-again {
+    margin: 25px auto 35px;
+
+    min-width: 200px;
+}
+
+
+/* ======================================
+   RARITY STATISTICS
+   ====================================== */
+
+#rarity-breakdown {
+    display: grid;
+
+    grid-template-columns: repeat(5, 1fr);
+
+    gap: 10px;
+
+    margin: 25px 0;
+}
+
+.rarity-stat {
+    display: flex;
+    flex-direction: column;
+
+    gap: 8px;
+
+    padding: 12px 5px;
+
+    border: 2px solid;
+    border-radius: 5px;
+}
+
+.rarity-stat span {
+    font-size: 15px;
+}
+
+.rarity-stat strong {
+    font-size: 32px;
+}
+
+
+/* ======================================
+   RESULT CARDS
+   ====================================== */
+
+.result-card {
+    background: #fff5d9;
+
+    border: 3px solid var(--wood);
+    border-radius: 6px;
+
+    box-shadow: 0 4px var(--dark-wood);
+
+    padding: 20px;
+    margin: 20px 0;
+
+    text-align: left;
+}
+
+.result-card h3 {
+    font-size: 24px;
+    margin: 0 0 15px;
+}
+
+.result-card p {
+    font-size: 18px;
+}
+
+.correct-result {
+    color: var(--dark-green);
+    font-weight: bold;
+}
+
+.result-time {
+    color: #927c61;
+}
+
+.incorrect-attempts {
+    color: #a65c4d;
+
+    overflow-wrap: anywhere;
+}
+
+.special-answer {
+    background: #fff0ad;
+
+    border: 2px solid #dba42a;
+    border-radius: 4px;
+
+    padding: 12px;
+
+    color: #896000;
+    font-weight: bold;
+}
+
+
+/* ======================================
+   EXPANDABLE ANSWER LIST
+   ====================================== */
+
+details {
+    margin-top: 15px;
+}
+
+summary {
+    cursor: pointer;
+
+    padding: 10px 0;
+
+    font-size: 19px;
+    font-weight: bold;
+}
+
+.all-answers {
+    list-style: none;
+
+    padding: 0;
+    margin: 10px 0;
+}
+
+.all-answers li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 15px;
+
+    padding: 10px;
+
+    margin: 7px 0;
+
+    border-width: 2px;
+    border-style: solid;
+    border-radius: 4px;
+
+    font-size: 17px;
+}
+
+.all-answers .player-answer {
+    outline: 3px solid var(--green);
+
+    font-weight: bold;
+}
+
+
+/* ======================================
+   FOOTER
+   ====================================== */
+
+footer {
+    font-size: 15px;
+
+    opacity: 0.7;
+
+    margin-top: 40px;
+}
+
+
+/* ======================================
+   ANIMATIONS
+   ====================================== */
+
+@keyframes revealAnswer {
+
+    from {
+        opacity: 0;
+        transform: translateY(-10px) scale(0.95);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+
+}
+
+@keyframes goldenShimmer {
+
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+
+}
+
+@keyframes shakeInput {
+
+    0%, 100% {
+        transform: translateX(0);
+    }
+
+    25% {
+        transform: translateX(-7px);
+    }
+
+    50% {
+        transform: translateX(7px);
+    }
+
+    75% {
+        transform: translateX(-4px);
+    }
+
+}
+
+@keyframes timerPulse {
+
+    from {
+        transform: scale(1);
+    }
+
+    to {
+        transform: scale(1.08);
+    }
+
+}
+
+@keyframes celebration {
+
+    0% {
+        transform: scale(0.8);
+    }
+
+    50% {
+        transform: scale(1.15);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+
+}
+
+
+/* ======================================
+   MOBILE SUPPORT
+   ====================================== */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 15px 10px;
+    }
+
+    .panel {
+        padding: 20px 15px;
+        border-width: 3px;
+    }
+
+    h1 {
+        font-size: 48px;
+    }
+
+    .subtitle {
+        font-size: 18px;
+    }
+
+    #answer-form {
+        flex-direction: column;
+    }
+
+    .game-stats {
+        font-size: 17px;
+    }
+
+    #timer {
+        font-size: 44px;
+    }
+
+    #rarity-breakdown {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    #final-score {
+        font-size: 65px;
+    }
+
+    .all-answers li {
+        font-size: 14px;
+    }
+
+    .result-card {
+        padding: 12px;
+    }
+
+}
+
+
+/* ======================================
+   ACCESSIBILITY
+   ====================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+
+}

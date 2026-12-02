@@ -1,0 +1,6521 @@
+[
+  {
+    "id": 1,
+    "question": "Name a crop in the Spring section of the crop catalogue, excluding crops classified as Special or Wild Seeds.",
+    "category": "Farming",
+    "answers": [
+      {
+        "name": "Parsnip",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Potato",
+        "aliases": [
+          "potatoes"
+        ],
+        "rarity": 1
+      },
+      {
+        "name": "Cauliflower",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Strawberry",
+        "aliases": [
+          "strawberries"
+        ],
+        "rarity": 1
+      },
+      {
+        "name": "Green Bean",
+        "aliases": [
+          "green beans"
+        ],
+        "rarity": 2
+      },
+      {
+        "name": "Carrot",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Kale",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Garlic",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Coffee Bean",
+        "aliases": [
+          "coffee beans"
+        ],
+        "rarity": 3
+      },
+      {
+        "name": "Tulip",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Rhubarb",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Blue Jazz",
+        "aliases": [
+          "blue jazz flower"
+        ],
+        "rarity": 4
+      },
+      {
+        "name": "Unmilled Rice",
+        "aliases": [
+          "rice crop"
+        ],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Unmilled Rice"
+  },
+  {
+    "id": 2,
+    "question": "Name a crop in the Summer section of the crop catalogue, excluding crops classified as Special or Wild Seeds.",
+    "category": "Farming",
+    "answers": [
+      {
+        "name": "Blueberry",
+        "aliases": [
+          "blueberries"
+        ],
+        "rarity": 1
+      },
+      {
+        "name": "Melon",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Corn",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Starfruit",
+        "aliases": [
+          "star fruit"
+        ],
+        "rarity": 1
+      },
+      {
+        "name": "Tomato",
+        "aliases": [
+          "tomatoes"
+        ],
+        "rarity": 1
+      },
+      {
+        "name": "Hot Pepper",
+        "aliases": [
+          "hot peppers",
+          "chilli pepper",
+          "chili pepper"
+        ],
+        "rarity": 2
+      },
+      {
+        "name": "Wheat",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Hops",
+        "aliases": [
+          "hop"
+        ],
+        "rarity": 2
+      },
+      {
+        "name": "Sunflower",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Radish",
+        "aliases": [
+          "radishes"
+        ],
+        "rarity": 3
+      },
+      {
+        "name": "Red Cabbage",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Coffee Bean",
+        "aliases": [
+          "coffee beans"
+        ],
+        "rarity": 3
+      },
+      {
+        "name": "Poppy",
+        "aliases": [
+          "poppies"
+        ],
+        "rarity": 4
+      },
+      {
+        "name": "Summer Spangle",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Summer Squash",
+        "aliases": [],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Summer Squash"
+  },
+  {
+    "id": 3,
+    "question": "Name a crop in the Fall section of the crop catalogue, excluding crops classified as Special or Wild Seeds.",
+    "category": "Farming",
+    "answers": [
+      {
+        "name": "Pumpkin",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Cranberries",
+        "aliases": [
+          "cranberry"
+        ],
+        "rarity": 1
+      },
+      {
+        "name": "Corn",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Eggplant",
+        "aliases": [
+          "aubergine"
+        ],
+        "rarity": 1
+      },
+      {
+        "name": "Yam",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Grape",
+        "aliases": [
+          "grapes"
+        ],
+        "rarity": 2
+      },
+      {
+        "name": "Wheat",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Sunflower",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Amaranth",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Bok Choy",
+        "aliases": [
+          "pak choi",
+          "bok choi"
+        ],
+        "rarity": 3
+      },
+      {
+        "name": "Broccoli",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Fairy Rose",
+        "aliases": [
+          "fairy roses"
+        ],
+        "rarity": 4
+      },
+      {
+        "name": "Beet",
+        "aliases": [
+          "beetroot"
+        ],
+        "rarity": 4
+      },
+      {
+        "name": "Artichoke",
+        "aliases": [],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Artichoke"
+  },
+  {
+    "id": 4,
+    "question": "Name a crop that can become a giant crop.",
+    "category": "Farming",
+    "answers": [
+      {
+        "name": "Pumpkin",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Melon",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Cauliflower",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Powdermelon",
+        "aliases": [
+          "powder melon"
+        ],
+        "rarity": 4
+      },
+      {
+        "name": "Qi Fruit",
+        "aliases": [],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Qi Fruit"
+  },
+  {
+    "id": 5,
+    "question": "Name a crop from the standard multi-season crop list, excluding Tea Leaves, Fiber Seeds, quest crops and seasonal Wild Seeds.",
+    "category": "Farming",
+    "answers": [
+      {
+        "name": "Ancient Fruit",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Corn",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Wheat",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Sunflower",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Coffee Bean",
+        "aliases": [
+          "coffee beans"
+        ],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Coffee Bean"
+  },
+  {
+    "id": 6,
+    "question": "Name a fruit produced by a plantable fruit tree.",
+    "category": "Farming",
+    "answers": [
+      {
+        "name": "Apple",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Orange",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Peach",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Cherry",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Pomegranate",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Banana",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Apricot",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Mango",
+        "aliases": [],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Mango"
+  },
+  {
+    "id": 7,
+    "question": "Name an animal type that can live in a coop or barn, counting void and golden chickens separately but not ordinary chicken colours.",
+    "category": "Farming",
+    "answers": [
+      {
+        "name": "Chicken",
+        "aliases": [
+          "white chicken",
+          "brown chicken",
+          "blue chicken"
+        ],
+        "rarity": 1
+      },
+      {
+        "name": "Cow",
+        "aliases": [
+          "white cow",
+          "brown cow"
+        ],
+        "rarity": 1
+      },
+      {
+        "name": "Pig",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Duck",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Goat",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Sheep",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Rabbit",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Dinosaur",
+        "aliases": [
+          "dino"
+        ],
+        "rarity": 3
+      },
+      {
+        "name": "Void Chicken",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Golden Chicken",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Ostrich",
+        "aliases": [],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Ostrich"
+  },
+  {
+    "id": 8,
+    "question": "Name one of the eight selectable farm maps.",
+    "category": "Farming",
+    "answers": [
+      {
+        "name": "Standard Farm",
+        "aliases": [
+          "standard"
+        ],
+        "rarity": 1
+      },
+      {
+        "name": "Forest Farm",
+        "aliases": [
+          "forest"
+        ],
+        "rarity": 1
+      },
+      {
+        "name": "Riverland Farm",
+        "aliases": [
+          "riverland"
+        ],
+        "rarity": 2
+      },
+      {
+        "name": "Beach Farm",
+        "aliases": [
+          "beach"
+        ],
+        "rarity": 2
+      },
+      {
+        "name": "Hill-top Farm",
+        "aliases": [
+          "hilltop farm",
+          "hill top farm",
+          "hilltop"
+        ],
+        "rarity": 3
+      },
+      {
+        "name": "Meadowlands Farm",
+        "aliases": [
+          "meadowlands"
+        ],
+        "rarity": 3
+      },
+      {
+        "name": "Four Corners Farm",
+        "aliases": [
+          "four corners",
+          "4 corners"
+        ],
+        "rarity": 4
+      },
+      {
+        "name": "Wilderness Farm",
+        "aliases": [
+          "wilderness"
+        ],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Wilderness Farm"
+  },
+  {
+    "id": 9,
+    "question": "Name a marriage candidate.",
+    "category": "Villagers",
+    "answers": [
+      {
+        "name": "Abigail",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Sebastian",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Haley",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Leah",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Shane",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Penny",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Alex",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Sam",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Emily",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Harvey",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Elliott",
+        "aliases": [
+          "elliot"
+        ],
+        "rarity": 4
+      },
+      {
+        "name": "Maru",
+        "aliases": [],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Maru"
+  },
+  {
+    "id": 10,
+    "question": "Name a bachelor you can marry.",
+    "category": "Villagers",
+    "answers": [
+      {
+        "name": "Sebastian",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Shane",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Alex",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Sam",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Harvey",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Elliott",
+        "aliases": [
+          "elliot"
+        ],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Elliott"
+  },
+  {
+    "id": 11,
+    "question": "Name a bachelorette you can marry.",
+    "category": "Villagers",
+    "answers": [
+      {
+        "name": "Abigail",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Haley",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Leah",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Penny",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Emily",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Maru",
+        "aliases": [],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Maru"
+  },
+  {
+    "id": 12,
+    "question": "Name a giftable villager who cannot be married.",
+    "category": "Villagers",
+    "answers": [
+      {
+        "name": "Robin",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Lewis",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Pierre",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Linus",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Krobus",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Marnie",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Willy",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Clint",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Gus",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Pam",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Wizard",
+        "aliases": [
+          "rasmodius",
+          "the wizard",
+          "m rasmodius"
+        ],
+        "rarity": 2
+      },
+      {
+        "name": "Caroline",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "George",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Evelyn",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Jodi",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Demetrius",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Jas",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Vincent",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Sandy",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Dwarf",
+        "aliases": [
+          "the dwarf"
+        ],
+        "rarity": 4
+      },
+      {
+        "name": "Kent",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Leo",
+        "aliases": [],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Leo"
+  },
+  {
+    "id": 13,
+    "question": "Name a villager whose birthday is in Spring.",
+    "category": "Villagers",
+    "answers": [
+      {
+        "name": "Haley",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Shane",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Lewis",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Pierre",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Emily",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Pam",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Vincent",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Kent",
+        "aliases": [],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Kent"
+  },
+  {
+    "id": 14,
+    "question": "Name a villager whose birthday is in Summer.",
+    "category": "Villagers",
+    "answers": [
+      {
+        "name": "Alex",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Sam",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Willy",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Gus",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Maru",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Jas",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Demetrius",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Leo",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Dwarf",
+        "aliases": [
+          "the dwarf"
+        ],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Dwarf"
+  },
+  {
+    "id": 15,
+    "question": "Name a villager whose birthday is in Fall (Autumn).",
+    "category": "Villagers",
+    "answers": [
+      {
+        "name": "Abigail",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Robin",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Penny",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Elliott",
+        "aliases": [
+          "elliot"
+        ],
+        "rarity": 2
+      },
+      {
+        "name": "Marnie",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "George",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Jodi",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Sandy",
+        "aliases": [],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Sandy"
+  },
+  {
+    "id": 16,
+    "question": "Name a villager whose birthday is in Winter.",
+    "category": "Villagers",
+    "answers": [
+      {
+        "name": "Sebastian",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Leah",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Krobus",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Linus",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Harvey",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Wizard",
+        "aliases": [
+          "rasmodius",
+          "the wizard",
+          "m rasmodius"
+        ],
+        "rarity": 3
+      },
+      {
+        "name": "Clint",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Evelyn",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Caroline",
+        "aliases": [],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Caroline"
+  },
+  {
+    "id": 17,
+    "question": "Name a non-giftable NPC listed in the Villagers catalogue.",
+    "category": "Villagers",
+    "answers": [
+      {
+        "name": "Morris",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Mr. Qi",
+        "aliases": [
+          "mr qi",
+          "qi"
+        ],
+        "rarity": 1
+      },
+      {
+        "name": "Gunther",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Grandpa",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Marlon",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Governor",
+        "aliases": [
+          "the governor"
+        ],
+        "rarity": 2
+      },
+      {
+        "name": "Gil",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Professor Snail",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Birdie",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Henchman",
+        "aliases": [
+          "the henchman"
+        ],
+        "rarity": 4
+      },
+      {
+        "name": "Bouncer",
+        "aliases": [
+          "the bouncer"
+        ],
+        "rarity": 4
+      },
+      {
+        "name": "Fizz",
+        "aliases": [],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Fizz"
+  },
+  {
+    "id": 18,
+    "question": "Name one of the five original legendary fish.",
+    "category": "Fishing",
+    "answers": [
+      {
+        "name": "Legend",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Crimsonfish",
+        "aliases": [
+          "crimson fish"
+        ],
+        "rarity": 2
+      },
+      {
+        "name": "Glacierfish",
+        "aliases": [
+          "glacier fish"
+        ],
+        "rarity": 3
+      },
+      {
+        "name": "Mutant Carp",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Angler",
+        "aliases": [],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Angler"
+  },
+  {
+    "id": 19,
+    "question": "Name a legendary fish caught during Qi's Extended Family quest.",
+    "category": "Fishing",
+    "answers": [
+      {
+        "name": "Legend II",
+        "aliases": [
+          "legend 2"
+        ],
+        "rarity": 1
+      },
+      {
+        "name": "Son of Crimsonfish",
+        "aliases": [
+          "son of crimson fish"
+        ],
+        "rarity": 2
+      },
+      {
+        "name": "Glacierfish Jr.",
+        "aliases": [
+          "glacierfish jr",
+          "glacierfish junior",
+          "glacier fish jr"
+        ],
+        "rarity": 3
+      },
+      {
+        "name": "Ms. Angler",
+        "aliases": [
+          "ms angler"
+        ],
+        "rarity": 4
+      },
+      {
+        "name": "Radioactive Carp",
+        "aliases": [],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Radioactive Carp"
+  },
+  {
+    "id": 20,
+    "question": "Name a creature that can be caught in a Crab Pot, excluding trash.",
+    "category": "Fishing",
+    "answers": [
+      {
+        "name": "Crab",
+        "aliases": [
+          "crabs"
+        ],
+        "rarity": 1
+      },
+      {
+        "name": "Lobster",
+        "aliases": [
+          "lobsters"
+        ],
+        "rarity": 1
+      },
+      {
+        "name": "Clam",
+        "aliases": [
+          "clams"
+        ],
+        "rarity": 1
+      },
+      {
+        "name": "Shrimp",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Snail",
+        "aliases": [
+          "snails"
+        ],
+        "rarity": 2
+      },
+      {
+        "name": "Crayfish",
+        "aliases": [
+          "crawfish"
+        ],
+        "rarity": 2
+      },
+      {
+        "name": "Mussel",
+        "aliases": [
+          "mussels"
+        ],
+        "rarity": 3
+      },
+      {
+        "name": "Oyster",
+        "aliases": [
+          "oysters"
+        ],
+        "rarity": 3
+      },
+      {
+        "name": "Cockle",
+        "aliases": [
+          "cockles"
+        ],
+        "rarity": 4
+      },
+      {
+        "name": "Periwinkle",
+        "aliases": [
+          "periwinkles"
+        ],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Periwinkle"
+  },
+  {
+    "id": 21,
+    "question": "Name a fish on the Night Market submarine fishing table, including the non-exclusive fish.",
+    "category": "Fishing",
+    "answers": [
+      {
+        "name": "Blobfish",
+        "aliases": [
+          "blob fish"
+        ],
+        "rarity": 1
+      },
+      {
+        "name": "Midnight Squid",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Octopus",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Super Cucumber",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Spook Fish",
+        "aliases": [
+          "spookfish"
+        ],
+        "rarity": 4
+      },
+      {
+        "name": "Sea Cucumber",
+        "aliases": [],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Sea Cucumber"
+  },
+  {
+    "id": 22,
+    "question": "Name a type of fishing tackle that can be attached to an Iridium Rod.",
+    "category": "Fishing",
+    "answers": [
+      {
+        "name": "Trap Bobber",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Cork Bobber",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Spinner",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Dressed Spinner",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Treasure Hunter",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Sonar Bobber",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Lead Bobber",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Barbed Hook",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Quality Bobber",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Curiosity Lure",
+        "aliases": [],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Curiosity Lure"
+  },
+  {
+    "id": 23,
+    "question": "Name any of the five movement behaviours used by fish in the fishing minigame.",
+    "category": "Fishing",
+    "answers": [
+      {
+        "name": "Mixed",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Dart",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Smooth",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Sinker",
+        "aliases": [
+          "sinking"
+        ],
+        "rarity": 4
+      },
+      {
+        "name": "Floater",
+        "aliases": [
+          "floating"
+        ],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Floater"
+  },
+  {
+    "id": 24,
+    "question": "Name a gem (not a geode mineral or foraged mineral) from the Minerals catalogue.",
+    "category": "Mining",
+    "answers": [
+      {
+        "name": "Diamond",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Prismatic Shard",
+        "aliases": [
+          "prism shard"
+        ],
+        "rarity": 1
+      },
+      {
+        "name": "Amethyst",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Ruby",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Emerald",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Jade",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Topaz",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Aquamarine",
+        "aliases": [
+          "aqua marine"
+        ],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Aquamarine"
+  },
+  {
+    "id": 25,
+    "question": "Name one of the 41 geode minerals in the museum collection.",
+    "category": "Mining",
+    "answers": [
+      {
+        "name": "Thunder Egg",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Petrified Slime",
+        "aliases": [
+          "petrified slimes"
+        ],
+        "rarity": 1
+      },
+      {
+        "name": "Obsidian",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Granite",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Limestone",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Marble",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Sandstone",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Slate",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Pyrite",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Opal",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Malachite",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Basalt",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Tigerseye",
+        "aliases": [
+          "tiger eye",
+          "tigers eye"
+        ],
+        "rarity": 2
+      },
+      {
+        "name": "Fire Opal",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Ocean Stone",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Ghost Crystal",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Lemon Stone",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Fairy Stone",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Star Shards",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Jasper",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Hematite",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Dolomite",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Calcite",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Baryte",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Soapstone",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Aerinite",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Alamite",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Bixite",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Celestine",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Esperite",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Fluorapatite",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Geminite",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Helvite",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Jagoite",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Jamborite",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Kyanite",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Lunarite",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Nekoite",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Neptunite",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Orpiment",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Mudstone",
+        "aliases": [],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Mudstone"
+  },
+  {
+    "id": 26,
+    "question": "Name an artifact in the museum Artifacts collection, excluding the four Dwarf Scrolls.",
+    "category": "Museum",
+    "answers": [
+      {
+        "name": "Dinosaur Egg",
+        "aliases": [
+          "dino egg"
+        ],
+        "rarity": 1
+      },
+      {
+        "name": "Ancient Seed",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Chicken Statue",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Rusty Spoon",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Arrowhead",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Ancient Doll",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Ancient Sword",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Anchor",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Dried Starfish",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Rusty Spur",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Rusty Cog",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Dwarf Gadget",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Dwarvish Helm",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Golden Mask",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Golden Relic",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Chipped Amphora",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Elvish Jewelry",
+        "aliases": [
+          "elvish jewellery"
+        ],
+        "rarity": 3
+      },
+      {
+        "name": "Chewing Stick",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Ornamental Fan",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Rare Disc",
+        "aliases": [
+          "rare disk"
+        ],
+        "rarity": 3
+      },
+      {
+        "name": "Prehistoric Tool",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Glass Shards",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Bone Flute",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Ancient Drum",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Strange Doll (green)",
+        "aliases": [
+          "green strange doll",
+          "green doll"
+        ],
+        "rarity": 3
+      },
+      {
+        "name": "Strange Doll (yellow)",
+        "aliases": [
+          "yellow strange doll",
+          "yellow doll"
+        ],
+        "rarity": 3
+      },
+      {
+        "name": "Prehistoric Skull",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Skeletal Hand",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Skeletal Tail",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Prehistoric Handaxe",
+        "aliases": [
+          "prehistoric hand axe"
+        ],
+        "rarity": 4
+      },
+      {
+        "name": "Prehistoric Scapula",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Prehistoric Tibia",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Prehistoric Rib",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Prehistoric Vertebra",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Nautilus Fossil",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Palm Fossil",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Trilobite",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Amphibian Fossil",
+        "aliases": [],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Amphibian Fossil"
+  },
+  {
+    "id": 27,
+    "question": "Name a museum artifact whose name starts with Prehistoric.",
+    "category": "Museum",
+    "answers": [
+      {
+        "name": "Prehistoric Skull",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Prehistoric Tool",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Prehistoric Rib",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Prehistoric Handaxe",
+        "aliases": [
+          "prehistoric hand axe"
+        ],
+        "rarity": 3
+      },
+      {
+        "name": "Prehistoric Tibia",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Prehistoric Scapula",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Prehistoric Vertebra",
+        "aliases": [],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Prehistoric Vertebra"
+  },
+  {
+    "id": 28,
+    "question": "Name a room or section of the Community Center that contains standard bundles.",
+    "category": "Community Center",
+    "answers": [
+      {
+        "name": "Pantry",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Fish Tank",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Crafts Room",
+        "aliases": [
+          "craft room"
+        ],
+        "rarity": 2
+      },
+      {
+        "name": "Boiler Room",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Vault",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Bulletin Board",
+        "aliases": [],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Bulletin Board"
+  },
+  {
+    "id": 29,
+    "question": "Name an item accepted in the standard Exotic Foraging Bundle.",
+    "category": "Community Center",
+    "answers": [
+      {
+        "name": "Coconut",
+        "aliases": [
+          "coconuts"
+        ],
+        "rarity": 1
+      },
+      {
+        "name": "Cactus Fruit",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Cave Carrot",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Maple Syrup",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Oak Resin",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Pine Tar",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Red Mushroom",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Purple Mushroom",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Morel",
+        "aliases": [
+          "morel mushroom",
+          "morels"
+        ],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Morel"
+  },
+  {
+    "id": 30,
+    "question": "Name an item accepted in the standard Artisan Bundle.",
+    "category": "Community Center",
+    "answers": [
+      {
+        "name": "Honey",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Cheese",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Jelly",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Goat Cheese",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Apple",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Orange",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Peach",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Cherry",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Pomegranate",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Truffle Oil",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Cloth",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Apricot",
+        "aliases": [],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Apricot"
+  },
+  {
+    "id": 31,
+    "question": "Name a fish accepted in any standard Fish Tank bundle except the Crab Pot Bundle.",
+    "category": "Community Center",
+    "answers": [
+      {
+        "name": "Catfish",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Largemouth Bass",
+        "aliases": [
+          "large mouth bass"
+        ],
+        "rarity": 1
+      },
+      {
+        "name": "Sardine",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Tuna",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Eel",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Carp",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Sunfish",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Shad",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Bream",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Red Snapper",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Tilapia",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Walleye",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Bullhead",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Sturgeon",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Pufferfish",
+        "aliases": [
+          "puffer fish",
+          "puffer"
+        ],
+        "rarity": 3
+      },
+      {
+        "name": "Ghostfish",
+        "aliases": [
+          "ghost fish"
+        ],
+        "rarity": 3
+      },
+      {
+        "name": "Tiger Trout",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Sandfish",
+        "aliases": [
+          "sand fish"
+        ],
+        "rarity": 4
+      },
+      {
+        "name": "Woodskip",
+        "aliases": [
+          "wood skip"
+        ],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Woodskip"
+  },
+  {
+    "id": 32,
+    "question": "Name an item accepted in the standard Chef's Bundle.",
+    "category": "Community Center",
+    "answers": [
+      {
+        "name": "Fried Egg",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Maple Syrup",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Truffle",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Maki Roll",
+        "aliases": [
+          "maki"
+        ],
+        "rarity": 3
+      },
+      {
+        "name": "Fiddlehead Fern",
+        "aliases": [
+          "fiddlehead"
+        ],
+        "rarity": 4
+      },
+      {
+        "name": "Poppy",
+        "aliases": [
+          "poppies"
+        ],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Poppy"
+  },
+  {
+    "id": 33,
+    "question": "Name an item accepted in the standard Dye Bundle.",
+    "category": "Community Center",
+    "answers": [
+      {
+        "name": "Sunflower",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Red Mushroom",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Aquamarine",
+        "aliases": [
+          "aqua marine"
+        ],
+        "rarity": 3
+      },
+      {
+        "name": "Red Cabbage",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Duck Feather",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Sea Urchin",
+        "aliases": [
+          "sea urchins"
+        ],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Sea Urchin"
+  },
+  {
+    "id": 34,
+    "question": "Name an item accepted in the standard Field Research or Enchanter's Bundle.",
+    "category": "Community Center",
+    "answers": [
+      {
+        "name": "Wine",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Purple Mushroom",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Oak Resin",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Chub",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Frozen Geode",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Nautilus Shell",
+        "aliases": [
+          "nautilus shells"
+        ],
+        "rarity": 4
+      },
+      {
+        "name": "Rabbit's Foot",
+        "aliases": [
+          "rabbits foot",
+          "rabbit foot",
+          "rabbit’s foot"
+        ],
+        "rarity": 4
+      },
+      {
+        "name": "Pomegranate",
+        "aliases": [],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Pomegranate"
+  },
+  {
+    "id": 35,
+    "question": "Name an item accepted in the standard Fodder or Chef's Bundle.",
+    "category": "Community Center",
+    "answers": [
+      {
+        "name": "Wheat",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Hay",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Fried Egg",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Apple",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Maple Syrup",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Truffle",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Maki Roll",
+        "aliases": [
+          "maki"
+        ],
+        "rarity": 3
+      },
+      {
+        "name": "Poppy",
+        "aliases": [
+          "poppies"
+        ],
+        "rarity": 4
+      },
+      {
+        "name": "Fiddlehead Fern",
+        "aliases": [
+          "fiddlehead"
+        ],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Fiddlehead Fern"
+  },
+  {
+    "id": 36,
+    "question": "Name an item accepted in the Missing Bundle in the abandoned JojaMart, ignoring required quantities and quality grades.",
+    "category": "Community Center",
+    "answers": [
+      {
+        "name": "Dinosaur Mayonnaise",
+        "aliases": [
+          "dino mayo",
+          "dinosaur mayo"
+        ],
+        "rarity": 1
+      },
+      {
+        "name": "Prismatic Shard",
+        "aliases": [
+          "prism shard"
+        ],
+        "rarity": 1
+      },
+      {
+        "name": "Ancient Fruit",
+        "aliases": [
+          "gold ancient fruit",
+          "gold quality ancient fruit",
+          "iridium ancient fruit"
+        ],
+        "rarity": 2
+      },
+      {
+        "name": "Caviar",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Wine",
+        "aliases": [
+          "silver wine",
+          "silver quality wine",
+          "silver or higher wine",
+          "gold wine",
+          "iridium wine"
+        ],
+        "rarity": 4
+      },
+      {
+        "name": "Void Salmon",
+        "aliases": [
+          "gold void salmon",
+          "gold quality void salmon",
+          "iridium void salmon"
+        ],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Void Salmon"
+  },
+  {
+    "id": 37,
+    "question": "Name an annual festival, including the smaller multi-day events added in 1.6.",
+    "category": "Events",
+    "answers": [
+      {
+        "name": "Egg Festival",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Flower Dance",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Luau",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Stardew Valley Fair",
+        "aliases": [
+          "stardew fair",
+          "fair"
+        ],
+        "rarity": 1
+      },
+      {
+        "name": "Spirit's Eve",
+        "aliases": [
+          "spirits eve",
+          "halloween",
+          "Spirit’s Eve"
+        ],
+        "rarity": 2
+      },
+      {
+        "name": "Night Market",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Feast of the Winter Star",
+        "aliases": [
+          "winter star"
+        ],
+        "rarity": 2
+      },
+      {
+        "name": "Dance of the Moonlight Jellies",
+        "aliases": [
+          "moonlight jellies",
+          "jelly dance"
+        ],
+        "rarity": 3
+      },
+      {
+        "name": "Festival of Ice",
+        "aliases": [
+          "ice festival"
+        ],
+        "rarity": 3
+      },
+      {
+        "name": "Desert Festival",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "SquidFest",
+        "aliases": [
+          "squid fest"
+        ],
+        "rarity": 4
+      },
+      {
+        "name": "Trout Derby",
+        "aliases": [],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Trout Derby"
+  },
+  {
+    "id": 38,
+    "question": "Name a trinket that can be equipped in the trinket slot.",
+    "category": "Combat",
+    "answers": [
+      {
+        "name": "Fairy Box",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Frog Egg",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Ice Rod",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Magic Quiver",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Parrot Egg",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Basilisk Paw",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Golden Spur",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Magic Hair Gel",
+        "aliases": [
+          "hair gel"
+        ],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Magic Hair Gel"
+  },
+  {
+    "id": 39,
+    "question": "Name a ring that can be equipped by the player, including the multiplayer Wedding Ring but excluding rings combined at the Forge.",
+    "category": "Combat",
+    "answers": [
+      {
+        "name": "Iridium Band",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Glow Ring",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Magnet Ring",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Slime Charmer Ring",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Burglar's Ring",
+        "aliases": [
+          "burglars ring",
+          "Burglar’s Ring"
+        ],
+        "rarity": 1
+      },
+      {
+        "name": "Small Glow Ring",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Small Magnet Ring",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Glowstone Ring",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Lucky Ring",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Ruby Ring",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Vampire Ring",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Napalm Ring",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Wedding Ring",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Amethyst Ring",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Aquamarine Ring",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Emerald Ring",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Jade Ring",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Topaz Ring",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Crabshell Ring",
+        "aliases": [
+          "crab shell ring"
+        ],
+        "rarity": 3
+      },
+      {
+        "name": "Phoenix Ring",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Hot Java Ring",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Savage Ring",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Ring of Yoba",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Warrior Ring",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Sturdy Ring",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Immunity Band",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Protection Ring",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Thorns Ring",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Soul Sapper Ring",
+        "aliases": [],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Soul Sapper Ring"
+  },
+  {
+    "id": 40,
+    "question": "Name a type of wearable footwear (boots, shoes or sneakers) obtainable in the unmodded game.",
+    "category": "Combat",
+    "answers": [
+      {
+        "name": "Sneakers",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Space Boots",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Leather Boots",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Rubber Boots",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Tundra Boots",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Firewalker Boots",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Mermaid Boots",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Combat Boots",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Dark Boots",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Thermal Boots",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Work Boots",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Cinderclown Shoes",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Dragonscale Boots",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Cowboy Boots",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Crystal Shoes",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Emily's Magic Boots",
+        "aliases": [
+          "emilys magic boots",
+          "Emily’s Magic Boots"
+        ],
+        "rarity": 4
+      },
+      {
+        "name": "Genie Shoes",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Leprechaun Shoes",
+        "aliases": [],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Leprechaun Shoes"
+  },
+  {
+    "id": 41,
+    "question": "Name a power book that counts towards the Well-Read achievement.",
+    "category": "Books",
+    "answers": [
+      {
+        "name": "Price Catalogue",
+        "aliases": [
+          "price catalog"
+        ],
+        "rarity": 1
+      },
+      {
+        "name": "Animal Catalogue",
+        "aliases": [
+          "animal catalog"
+        ],
+        "rarity": 1
+      },
+      {
+        "name": "Book of Mysteries",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Monster Compendium",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Way Of The Wind pt. 1",
+        "aliases": [
+          "way of the wind 1",
+          "Way Of The Wind pt 1"
+        ],
+        "rarity": 2
+      },
+      {
+        "name": "Way Of The Wind pt. 2",
+        "aliases": [
+          "way of the wind 2",
+          "Way Of The Wind pt 2"
+        ],
+        "rarity": 2
+      },
+      {
+        "name": "Friendship 101",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Horse: The Book",
+        "aliases": [
+          "horse the book"
+        ],
+        "rarity": 2
+      },
+      {
+        "name": "Woody's Secret",
+        "aliases": [
+          "woodys secret",
+          "Woody’s Secret"
+        ],
+        "rarity": 3
+      },
+      {
+        "name": "Raccoon Journal",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Jewels Of The Sea",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Dwarvish Safety Manual",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "The Diamond Hunter",
+        "aliases": [
+          "diamond hunter"
+        ],
+        "rarity": 3
+      },
+      {
+        "name": "Mapping Cave Systems",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Jack Be Nimble, Jack Be Thick",
+        "aliases": [
+          "jack be nimble jack be thick"
+        ],
+        "rarity": 4
+      },
+      {
+        "name": "The Art O' Crabbing",
+        "aliases": [
+          "art of crabbing",
+          "The Art O’ Crabbing",
+          "The Art O Crabbing"
+        ],
+        "rarity": 4
+      },
+      {
+        "name": "Treasure Appraisal Guide",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Ol' Slitherlegs",
+        "aliases": [
+          "ol slitherlegs",
+          "Ol’ Slitherlegs"
+        ],
+        "rarity": 4
+      },
+      {
+        "name": "The Alleyway Buffet",
+        "aliases": [
+          "alleyway buffet"
+        ],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "The Alleyway Buffet"
+  },
+  {
+    "id": 42,
+    "question": "Name a book that directly grants skill XP rather than unlocking a permanent power or cooking recipes.",
+    "category": "Books",
+    "answers": [
+      {
+        "name": "Book Of Stars",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Stardew Valley Almanac",
+        "aliases": [
+          "almanac"
+        ],
+        "rarity": 2
+      },
+      {
+        "name": "Bait And Bobber",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Mining Monthly",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Combat Quarterly",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Woodcutter's Weekly",
+        "aliases": [
+          "woodcutters weekly",
+          "Woodcutter’s Weekly"
+        ],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Woodcutter's Weekly"
+  },
+  {
+    "id": 43,
+    "question": "Name one of the five trainable skills.",
+    "category": "Skills",
+    "answers": [
+      {
+        "name": "Farming",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Fishing",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Mining",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Combat",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Foraging",
+        "aliases": [],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Foraging"
+  },
+  {
+    "id": 44,
+    "question": "Name a Farming profession selectable at level 5 or 10.",
+    "category": "Skills",
+    "answers": [
+      {
+        "name": "Artisan",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Tiller",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Rancher",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Agriculturist",
+        "aliases": [
+          "agriculturalist"
+        ],
+        "rarity": 4
+      },
+      {
+        "name": "Coopmaster",
+        "aliases": [
+          "coop master"
+        ],
+        "rarity": 4
+      },
+      {
+        "name": "Shepherd",
+        "aliases": [],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Shepherd"
+  },
+  {
+    "id": 45,
+    "question": "Name a Fishing profession selectable at level 5 or 10.",
+    "category": "Skills",
+    "answers": [
+      {
+        "name": "Fisher",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Angler",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Pirate",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Trapper",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Mariner",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Luremaster",
+        "aliases": [
+          "lure master"
+        ],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Luremaster"
+  },
+  {
+    "id": 46,
+    "question": "Name a Mining profession selectable at level 5 or 10.",
+    "category": "Skills",
+    "answers": [
+      {
+        "name": "Miner",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Geologist",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Excavator",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Blacksmith",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Prospector",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Gemologist",
+        "aliases": [
+          "gemmologist"
+        ],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Gemologist"
+  },
+  {
+    "id": 47,
+    "question": "Name a Foraging profession selectable at level 5 or 10.",
+    "category": "Skills",
+    "answers": [
+      {
+        "name": "Botanist",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Gatherer",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Forester",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Tracker",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Lumberjack",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Tapper",
+        "aliases": [],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Tapper"
+  },
+  {
+    "id": 48,
+    "question": "Name a Combat profession selectable at level 5 or 10.",
+    "category": "Skills",
+    "answers": [
+      {
+        "name": "Fighter",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Brute",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Scout",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Defender",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Desperado",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Acrobat",
+        "aliases": [],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Acrobat"
+  },
+  {
+    "id": 49,
+    "question": "Name a profession selectable at skill level 5 (any skill).",
+    "category": "Skills",
+    "answers": [
+      {
+        "name": "Fighter",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Fisher",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Tiller",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Miner",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Gatherer",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Rancher",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Geologist",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Forester",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Scout",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Trapper",
+        "aliases": [],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Trapper"
+  },
+  {
+    "id": 50,
+    "question": "Name a profession selectable at skill level 10 (any skill).",
+    "category": "Skills",
+    "answers": [
+      {
+        "name": "Artisan",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Botanist",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Angler",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Pirate",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Brute",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Excavator",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Gemologist",
+        "aliases": [
+          "gemmologist"
+        ],
+        "rarity": 2
+      },
+      {
+        "name": "Agriculturist",
+        "aliases": [
+          "agriculturalist"
+        ],
+        "rarity": 3
+      },
+      {
+        "name": "Coopmaster",
+        "aliases": [
+          "coop master"
+        ],
+        "rarity": 3
+      },
+      {
+        "name": "Lumberjack",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Blacksmith",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Defender",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Mariner",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Shepherd",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Prospector",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Tapper",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Tracker",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Luremaster",
+        "aliases": [
+          "lure master"
+        ],
+        "rarity": 4
+      },
+      {
+        "name": "Desperado",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Acrobat",
+        "aliases": [],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Acrobat"
+  },
+  {
+    "id": 51,
+    "question": "Name a movie shown at the Movie Theater.",
+    "category": "Cinema",
+    "answers": [
+      {
+        "name": "The Brave Little Sapling",
+        "aliases": [
+          "brave little sapling"
+        ],
+        "rarity": 1
+      },
+      {
+        "name": "Wumbus",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Journey Of The Prairie King: The Motion Picture",
+        "aliases": [
+          "journey of the prairie king"
+        ],
+        "rarity": 2
+      },
+      {
+        "name": "It Howls In The Rain",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "The Miracle At Coldstar Ranch",
+        "aliases": [
+          "miracle at coldstar ranch"
+        ],
+        "rarity": 3
+      },
+      {
+        "name": "The Zuzu City Express",
+        "aliases": [
+          "zuzu city express"
+        ],
+        "rarity": 4
+      },
+      {
+        "name": "Mysterium",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Natural Wonders: Exploring Our Vibrant World",
+        "aliases": [
+          "natural wonders"
+        ],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Natural Wonders: Exploring Our Vibrant World"
+  },
+  {
+    "id": 52,
+    "question": "Name an item that can be placed in a fish tank as a decoration (not a creature).",
+    "category": "Fishing",
+    "answers": [
+      {
+        "name": "Seaweed",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Coral",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Stone",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Anchor",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Rainbow Shell",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Pearl",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Treasure Chest",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Ancient Sword",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Hardwood",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Nautilus Shell",
+        "aliases": [
+          "nautilus shells"
+        ],
+        "rarity": 3
+      },
+      {
+        "name": "Joja Cola",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Clay",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Pineapple",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Lucky Purple Shorts",
+        "aliases": [
+          "purple shorts",
+          "mayors shorts",
+          "mayor's shorts"
+        ],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Lucky Purple Shorts"
+  },
+  {
+    "id": 53,
+    "question": "Name a cooking recipe that explicitly requires an egg (any accepted egg type).",
+    "category": "Cooking",
+    "answers": [
+      {
+        "name": "Fried Egg",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Omelet",
+        "aliases": [
+          "omelette"
+        ],
+        "rarity": 1
+      },
+      {
+        "name": "Pancakes",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Chocolate Cake",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Cookie",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Pink Cake",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Crab Cakes",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Blueberry Tart",
+        "aliases": [],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Blueberry Tart"
+  },
+  {
+    "id": 54,
+    "question": "Name a cooking recipe that explicitly requires milk (any accepted milk type).",
+    "category": "Cooking",
+    "answers": [
+      {
+        "name": "Omelet",
+        "aliases": [
+          "omelette"
+        ],
+        "rarity": 1
+      },
+      {
+        "name": "Ice Cream",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Complete Breakfast",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Pumpkin Soup",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Parsnip Soup",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Pumpkin Pie",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Rice Pudding",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Banana Pudding",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Chowder",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Lobster Bisque",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Artichoke Dip",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Miner's Treat",
+        "aliases": [
+          "miners treat",
+          "Miner’s Treat"
+        ],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Miner's Treat"
+  },
+  {
+    "id": 55,
+    "question": "Name a cooking recipe that explicitly requires tomato.",
+    "category": "Cooking",
+    "answers": [
+      {
+        "name": "Pizza",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Spaghetti",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Vegetable Medley",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Eggplant Parmesan",
+        "aliases": [
+          "aubergine parmesan"
+        ],
+        "rarity": 2
+      },
+      {
+        "name": "Bruschetta",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Fish Stew",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Shrimp Cocktail",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Squid Ink Ravioli",
+        "aliases": [],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Squid Ink Ravioli"
+  },
+  {
+    "id": 56,
+    "question": "Name a cooking recipe that explicitly requires sugar.",
+    "category": "Cooking",
+    "answers": [
+      {
+        "name": "Chocolate Cake",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Cookie",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Ice Cream",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Pink Cake",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Pumpkin Pie",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Ginger Ale",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Rice Pudding",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Blueberry Tart",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Rhubarb Pie",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Cranberry Sauce",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Cranberry Candy",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Blackberry Cobbler",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Banana Pudding",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Glazed Yams",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Maple Bar",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Miner's Treat",
+        "aliases": [
+          "miners treat",
+          "Miner’s Treat"
+        ],
+        "rarity": 4
+      },
+      {
+        "name": "Poppyseed Muffin",
+        "aliases": [
+          "poppy seed muffin"
+        ],
+        "rarity": 4
+      },
+      {
+        "name": "Plum Pudding",
+        "aliases": [],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Plum Pudding"
+  },
+  {
+    "id": 57,
+    "question": "Name a cooking recipe that explicitly requires Wheat Flour.",
+    "category": "Cooking",
+    "answers": [
+      {
+        "name": "Bread",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Pizza",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Pancakes",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Cookie",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Chocolate Cake",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Spaghetti",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Pink Cake",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Pumpkin Pie",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Blueberry Tart",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Crab Cakes",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Rhubarb Pie",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Blackberry Cobbler",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Fried Calamari",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Crispy Bass",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Maple Bar",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Poppyseed Muffin",
+        "aliases": [
+          "poppy seed muffin"
+        ],
+        "rarity": 4
+      },
+      {
+        "name": "Squid Ink Ravioli",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Strange Bun",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Plum Pudding",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Baked Fish",
+        "aliases": [],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Baked Fish"
+  },
+  {
+    "id": 58,
+    "question": "Name a cooking recipe that explicitly requires Oil (not Truffle Oil).",
+    "category": "Cooking",
+    "answers": [
+      {
+        "name": "Hashbrowns",
+        "aliases": [
+          "hash browns"
+        ],
+        "rarity": 1
+      },
+      {
+        "name": "Fried Mushroom",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Crab Cakes",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Fried Calamari",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Crispy Bass",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Fried Eel",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Stir Fry",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Bruschetta",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Radish Salad",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Fiddlehead Risotto",
+        "aliases": [],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Fiddlehead Risotto"
+  },
+  {
+    "id": 59,
+    "question": "Name a cooking recipe whose name contains the word Soup.",
+    "category": "Cooking",
+    "answers": [
+      {
+        "name": "Pumpkin Soup",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Parsnip Soup",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Trout Soup",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Tom Kha Soup",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Algae Soup",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Moss Soup",
+        "aliases": [],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Moss Soup"
+  },
+  {
+    "id": 60,
+    "question": "Name a cooking recipe whose name starts with F.",
+    "category": "Cooking",
+    "answers": [
+      {
+        "name": "Fried Egg",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Fruit Salad",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Fried Mushroom",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Farmer's Lunch",
+        "aliases": [
+          "farmers lunch",
+          "Farmer’s Lunch"
+        ],
+        "rarity": 2
+      },
+      {
+        "name": "Fish Taco",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Fried Eel",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Fried Calamari",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Fish Stew",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Fiddlehead Risotto",
+        "aliases": [],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Fiddlehead Risotto"
+  },
+  {
+    "id": 61,
+    "question": "Name a cooking recipe whose name starts with P.",
+    "category": "Cooking",
+    "answers": [
+      {
+        "name": "Pizza",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Pancakes",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Pink Cake",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Pumpkin Pie",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Pepper Poppers",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Pumpkin Soup",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Parsnip Soup",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Pale Broth",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Poppyseed Muffin",
+        "aliases": [
+          "poppy seed muffin"
+        ],
+        "rarity": 4
+      },
+      {
+        "name": "Plum Pudding",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Poi",
+        "aliases": [],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Poi"
+  },
+  {
+    "id": 62,
+    "question": "Name a cooking recipe whose name starts with C.",
+    "category": "Cooking",
+    "answers": [
+      {
+        "name": "Cookie",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Chocolate Cake",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Complete Breakfast",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Cheese Cauliflower",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Crab Cakes",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Carp Surprise",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Crispy Bass",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Cranberry Sauce",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Coleslaw",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Chowder",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Cranberry Candy",
+        "aliases": [],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Cranberry Candy"
+  },
+  {
+    "id": 63,
+    "question": "Name a cooking recipe whose name starts with S.",
+    "category": "Cooking",
+    "answers": [
+      {
+        "name": "Sashimi",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Spaghetti",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Salad",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Spicy Eel",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Salmon Dinner",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Seafoam Pudding",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Stir Fry",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Squid Ink Ravioli",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Super Meal",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Survival Burger",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Strange Bun",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Stuffing",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Shrimp Cocktail",
+        "aliases": [],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Stuffing"
+  },
+  {
+    "id": 64,
+    "question": "Name a cooking recipe that explicitly requires a crab pot creature (rather than any fish).",
+    "category": "Cooking",
+    "answers": [
+      {
+        "name": "Crab Cakes",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Lobster Bisque",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Chowder",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Fish Stew",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Shrimp Cocktail",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Tom Kha Soup",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Escargot",
+        "aliases": [
+          "escargots"
+        ],
+        "rarity": 4
+      },
+      {
+        "name": "Strange Bun",
+        "aliases": [],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Strange Bun"
+  },
+  {
+    "id": 65,
+    "question": "Name a dish that has an explicit ingredient normally obtained by foraging (from the cooking ingredient table's foraged goods category).",
+    "category": "Cooking",
+    "answers": [
+      {
+        "name": "Salad",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Fried Mushroom",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Survival Burger",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Roots Platter",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Miner's Treat",
+        "aliases": [
+          "miners treat",
+          "Miner’s Treat"
+        ],
+        "rarity": 2
+      },
+      {
+        "name": "Ginger Ale",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Stir Fry",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Blackberry Cobbler",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Stuffing",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Tom Kha Soup",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Tropical Curry",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Mango Sticky Rice",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Fiddlehead Risotto",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Roasted Hazelnuts",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Plum Pudding",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Shrimp Cocktail",
+        "aliases": [],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Shrimp Cocktail"
+  },
+  {
+    "id": 66,
+    "question": "Name a rod-caught fish in the mainland Beach location list, excluding Night Market-exclusive fish and non-fish catches.",
+    "category": "Fishing",
+    "answers": [
+      {
+        "name": "Sardine",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Tuna",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Anchovy",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Eel",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Pufferfish",
+        "aliases": [
+          "puffer fish",
+          "puffer"
+        ],
+        "rarity": 1
+      },
+      {
+        "name": "Red Snapper",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Tilapia",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Flounder",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Halibut",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Squid",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Octopus",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Herring",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Albacore",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Red Mullet",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Sea Cucumber",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Super Cucumber",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Crimsonfish",
+        "aliases": [
+          "crimson fish"
+        ],
+        "rarity": 4
+      },
+      {
+        "name": "Son of Crimsonfish",
+        "aliases": [
+          "son of crimson fish"
+        ],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Son of Crimsonfish"
+  },
+  {
+    "id": 67,
+    "question": "Name a fish listed for the Mountain Lake, including legendary fish and their relatives.",
+    "category": "Fishing",
+    "answers": [
+      {
+        "name": "Carp",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Largemouth Bass",
+        "aliases": [
+          "large mouth bass"
+        ],
+        "rarity": 1
+      },
+      {
+        "name": "Sturgeon",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Chub",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Bullhead",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Rainbow Trout",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Perch",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Walleye",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Lingcod",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Midnight Carp",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Legend",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Legend II",
+        "aliases": [
+          "legend 2"
+        ],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Legend II"
+  },
+  {
+    "id": 68,
+    "question": "Name a fish listed for the river locations, including legendary fish and their relatives.",
+    "category": "Fishing",
+    "answers": [
+      {
+        "name": "Catfish",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Salmon",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Sunfish",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Bream",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Smallmouth Bass",
+        "aliases": [
+          "small mouth bass"
+        ],
+        "rarity": 1
+      },
+      {
+        "name": "Shad",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Rainbow Trout",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Chub",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Pike",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Perch",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Walleye",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Tiger Trout",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Dorado",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Lingcod",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Angler",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Glacierfish",
+        "aliases": [
+          "glacier fish"
+        ],
+        "rarity": 4
+      },
+      {
+        "name": "Ms. Angler",
+        "aliases": [
+          "ms angler"
+        ],
+        "rarity": 4
+      },
+      {
+        "name": "Glacierfish Jr.",
+        "aliases": [
+          "glacierfish jr",
+          "glacierfish junior",
+          "glacier fish jr"
+        ],
+        "rarity": 4
+      },
+      {
+        "name": "Goby",
+        "aliases": [],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Goby"
+  },
+  {
+    "id": 69,
+    "question": "Name a fish listed for Ginger Island fishing locations, excluding jellies and crab pot catches.",
+    "category": "Fishing",
+    "answers": [
+      {
+        "name": "Tuna",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Pufferfish",
+        "aliases": [
+          "puffer fish",
+          "puffer"
+        ],
+        "rarity": 1
+      },
+      {
+        "name": "Tilapia",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Blue Discus",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Stingray",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Lionfish",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Flounder",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Octopus",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Super Cucumber",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Lava Eel",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Midnight Carp",
+        "aliases": [],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Midnight Carp"
+  },
+  {
+    "id": 70,
+    "question": "Name a fish whose official name ends in the word Carp.",
+    "category": "Fishing",
+    "answers": [
+      {
+        "name": "Carp",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Mutant Carp",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Midnight Carp",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Scorpion Carp",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Radioactive Carp",
+        "aliases": [],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Radioactive Carp"
+  },
+  {
+    "id": 71,
+    "question": "Name a type of bait or other item classified as bait that can be attached to a fishing rod.",
+    "category": "Fishing",
+    "answers": [
+      {
+        "name": "Bait",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Wild Bait",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Deluxe Bait",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Magic Bait",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Targeted Bait",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Challenge Bait",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Magnet",
+        "aliases": [],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Magnet"
+  },
+  {
+    "id": 72,
+    "question": "Name a fertilizer that can be applied to tilled soil (excluding Tree Fertilizer).",
+    "category": "Farming",
+    "answers": [
+      {
+        "name": "Basic Fertilizer",
+        "aliases": [
+          "basic fertiliser"
+        ],
+        "rarity": 1
+      },
+      {
+        "name": "Speed-Gro",
+        "aliases": [
+          "speed gro",
+          "speed grow",
+          "SpeedGro"
+        ],
+        "rarity": 1
+      },
+      {
+        "name": "Quality Fertilizer",
+        "aliases": [
+          "quality fertiliser"
+        ],
+        "rarity": 2
+      },
+      {
+        "name": "Deluxe Speed-Gro",
+        "aliases": [
+          "deluxe speed gro",
+          "deluxe speed grow",
+          "Deluxe SpeedGro"
+        ],
+        "rarity": 2
+      },
+      {
+        "name": "Basic Retaining Soil",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Deluxe Fertilizer",
+        "aliases": [
+          "deluxe fertiliser"
+        ],
+        "rarity": 3
+      },
+      {
+        "name": "Quality Retaining Soil",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Hyper Speed-Gro",
+        "aliases": [
+          "hyper speed gro",
+          "hyper speed grow",
+          "Hyper SpeedGro"
+        ],
+        "rarity": 4
+      },
+      {
+        "name": "Deluxe Retaining Soil",
+        "aliases": [],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Deluxe Retaining Soil"
+  },
+  {
+    "id": 73,
+    "question": "Name a refining machine from the equipment catalogue, excluding artisan equipment.",
+    "category": "Crafting",
+    "answers": [
+      {
+        "name": "Furnace",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Seed Maker",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Crystalarium",
+        "aliases": [
+          "crystallarium"
+        ],
+        "rarity": 1
+      },
+      {
+        "name": "Tapper",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Recycling Machine",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Charcoal Kiln",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Lightning Rod",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Worm Bin",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Geode Crusher",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Heavy Furnace",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Heavy Tapper",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Bone Mill",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Solar Panel",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Wood Chipper",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Mushroom Log",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Bait Maker",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Slime Egg-Press",
+        "aliases": [
+          "slime egg press",
+          "Slime EggPress"
+        ],
+        "rarity": 4
+      },
+      {
+        "name": "Slime Incubator",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Ostrich Incubator",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Deluxe Worm Bin",
+        "aliases": [],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Deluxe Worm Bin"
+  },
+  {
+    "id": 74,
+    "question": "Name a destination that has its own craftable Warp Totem.",
+    "category": "Crafting",
+    "answers": [
+      {
+        "name": "Farm",
+        "aliases": [
+          "warp totem farm",
+          "warp totem: farm"
+        ],
+        "rarity": 1
+      },
+      {
+        "name": "Beach",
+        "aliases": [
+          "warp totem beach",
+          "warp totem: beach"
+        ],
+        "rarity": 2
+      },
+      {
+        "name": "Desert",
+        "aliases": [
+          "warp totem desert",
+          "warp totem: desert"
+        ],
+        "rarity": 3
+      },
+      {
+        "name": "Island",
+        "aliases": [
+          "ginger island",
+          "warp totem island",
+          "warp totem: island"
+        ],
+        "rarity": 4
+      },
+      {
+        "name": "Mountains",
+        "aliases": [
+          "mountain",
+          "warp totem mountains",
+          "warp totem: mountains"
+        ],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Mountains"
+  },
+  {
+    "id": 75,
+    "question": "Name an item classified as a universally loved gift, even if a specific villager dislikes it.",
+    "category": "Villagers",
+    "answers": [
+      {
+        "name": "Prismatic Shard",
+        "aliases": [
+          "prism shard"
+        ],
+        "rarity": 1
+      },
+      {
+        "name": "Rabbit's Foot",
+        "aliases": [
+          "rabbits foot",
+          "rabbit foot",
+          "rabbit’s foot"
+        ],
+        "rarity": 1
+      },
+      {
+        "name": "Golden Pumpkin",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Stardrop Tea",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Pearl",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Magic Rock Candy",
+        "aliases": [],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Magic Rock Candy"
+  },
+  {
+    "id": 76,
+    "question": "Name a special order offered on the board in Qi's Walnut Room.",
+    "category": "Late Game",
+    "answers": [
+      {
+        "name": "Qi's Crop",
+        "aliases": [
+          "qis crop",
+          "Qi’s Crop"
+        ],
+        "rarity": 1
+      },
+      {
+        "name": "Skull Cavern Invasion",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Danger In The Deep",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Extended Family",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Qi's Kindness",
+        "aliases": [
+          "qis kindness",
+          "Qi’s Kindness"
+        ],
+        "rarity": 2
+      },
+      {
+        "name": "Four Precious Stones",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Qi's Hungry Challenge",
+        "aliases": [
+          "qis hungry challenge",
+          "Qi’s Hungry Challenge"
+        ],
+        "rarity": 3
+      },
+      {
+        "name": "Qi's Cuisine",
+        "aliases": [
+          "qis cuisine",
+          "Qi’s Cuisine"
+        ],
+        "rarity": 4
+      },
+      {
+        "name": "Qi's Prismatic Grange",
+        "aliases": [
+          "qis prismatic grange",
+          "Qi’s Prismatic Grange"
+        ],
+        "rarity": 4
+      },
+      {
+        "name": "Let's Play A Game",
+        "aliases": [
+          "lets play a game",
+          "Let’s Play A Game"
+        ],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Let's Play A Game"
+  },
+  {
+    "id": 77,
+    "question": "Name a monster category with its own eradication goal at the Adventurer's Guild.",
+    "category": "Combat",
+    "answers": [
+      {
+        "name": "Slimes",
+        "aliases": [
+          "slime"
+        ],
+        "rarity": 1
+      },
+      {
+        "name": "Bats",
+        "aliases": [
+          "bat",
+          "frost bat",
+          "lava bat",
+          "iridium bat"
+        ],
+        "rarity": 1
+      },
+      {
+        "name": "Dust Sprites",
+        "aliases": [
+          "dust sprite"
+        ],
+        "rarity": 1
+      },
+      {
+        "name": "Skeletons",
+        "aliases": [
+          "skeleton",
+          "skeleton mage"
+        ],
+        "rarity": 2
+      },
+      {
+        "name": "Serpents",
+        "aliases": [
+          "serpent",
+          "royal serpent"
+        ],
+        "rarity": 2
+      },
+      {
+        "name": "Mummies",
+        "aliases": [
+          "mummy"
+        ],
+        "rarity": 2
+      },
+      {
+        "name": "Void Spirits",
+        "aliases": [
+          "void spirit",
+          "shadow brute",
+          "shadow shaman",
+          "shadow brutes",
+          "shadow shamans",
+          "shadow sniper"
+        ],
+        "rarity": 3
+      },
+      {
+        "name": "Cave Insects",
+        "aliases": [
+          "cave insect",
+          "bug",
+          "bugs",
+          "cave fly",
+          "cave flies",
+          "grub",
+          "grubs",
+          "mutant fly",
+          "mutant grub",
+          "armored bug",
+          "armoured bug"
+        ],
+        "rarity": 3
+      },
+      {
+        "name": "Rock Crabs",
+        "aliases": [
+          "rock crab",
+          "lava crab",
+          "iridium crab"
+        ],
+        "rarity": 3
+      },
+      {
+        "name": "Pepper Rex",
+        "aliases": [
+          "pepper rexes"
+        ],
+        "rarity": 4
+      },
+      {
+        "name": "Magma Sprites",
+        "aliases": [
+          "magma sprite",
+          "magma sparker",
+          "magma sparkers"
+        ],
+        "rarity": 4
+      },
+      {
+        "name": "Duggies",
+        "aliases": [
+          "duggy",
+          "magma duggy"
+        ],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Duggies"
+  },
+  {
+    "id": 78,
+    "question": "Name a recipe in the cooking collection that starts with the letter B.",
+    "category": "Cooking",
+    "answers": [
+      {
+        "name": "Bread",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Baked Fish",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Bean Hotpot",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Blueberry Tart",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Banana Pudding",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Blackberry Cobbler",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Bruschetta",
+        "aliases": [],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Bruschetta"
+  },
+  {
+    "id": 79,
+    "question": "Name a recipe in the cooking collection that starts with the letter M.",
+    "category": "Cooking",
+    "answers": [
+      {
+        "name": "Maki Roll",
+        "aliases": [
+          "maki"
+        ],
+        "rarity": 1
+      },
+      {
+        "name": "Maple Bar",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Miner's Treat",
+        "aliases": [
+          "miners treat",
+          "Miner’s Treat"
+        ],
+        "rarity": 3
+      },
+      {
+        "name": "Moss Soup",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Mango Sticky Rice",
+        "aliases": [],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Mango Sticky Rice"
+  },
+  {
+    "id": 80,
+    "question": "Name a crop accepted in the standard Spring, Summer or Fall Crops Bundles.",
+    "category": "Community Center",
+    "answers": [
+      {
+        "name": "Parsnip",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Potato",
+        "aliases": [
+          "potatoes"
+        ],
+        "rarity": 1
+      },
+      {
+        "name": "Pumpkin",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Melon",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Blueberry",
+        "aliases": [
+          "blueberries"
+        ],
+        "rarity": 1
+      },
+      {
+        "name": "Cauliflower",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Tomato",
+        "aliases": [
+          "tomatoes"
+        ],
+        "rarity": 2
+      },
+      {
+        "name": "Corn",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Green Bean",
+        "aliases": [
+          "green beans"
+        ],
+        "rarity": 3
+      },
+      {
+        "name": "Eggplant",
+        "aliases": [
+          "aubergine"
+        ],
+        "rarity": 3
+      },
+      {
+        "name": "Hot Pepper",
+        "aliases": [
+          "hot peppers",
+          "chilli pepper",
+          "chili pepper"
+        ],
+        "rarity": 4
+      },
+      {
+        "name": "Yam",
+        "aliases": [],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Yam"
+  },
+  {
+    "id": 81,
+    "question": "Name a forage item accepted in the standard Spring or Summer Foraging Bundle.",
+    "category": "Community Center",
+    "answers": [
+      {
+        "name": "Daffodil",
+        "aliases": [
+          "daffodils"
+        ],
+        "rarity": 1
+      },
+      {
+        "name": "Dandelion",
+        "aliases": [
+          "dandelions"
+        ],
+        "rarity": 1
+      },
+      {
+        "name": "Leek",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Grape",
+        "aliases": [
+          "grapes"
+        ],
+        "rarity": 2
+      },
+      {
+        "name": "Wild Horseradish",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Spice Berry",
+        "aliases": [
+          "spice berries"
+        ],
+        "rarity": 4
+      },
+      {
+        "name": "Sweet Pea",
+        "aliases": [
+          "sweet peas"
+        ],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Sweet Pea"
+  },
+  {
+    "id": 82,
+    "question": "Name a forage item accepted in the standard Fall or Winter Foraging Bundle.",
+    "category": "Community Center",
+    "answers": [
+      {
+        "name": "Blackberry",
+        "aliases": [
+          "blackberries"
+        ],
+        "rarity": 1
+      },
+      {
+        "name": "Common Mushroom",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Hazelnut",
+        "aliases": [
+          "hazelnuts"
+        ],
+        "rarity": 2
+      },
+      {
+        "name": "Snow Yam",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Crystal Fruit",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Wild Plum",
+        "aliases": [
+          "wild plums"
+        ],
+        "rarity": 3
+      },
+      {
+        "name": "Winter Root",
+        "aliases": [
+          "winter roots"
+        ],
+        "rarity": 4
+      },
+      {
+        "name": "Crocus",
+        "aliases": [
+          "crocuses"
+        ],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Crocus"
+  },
+  {
+    "id": 83,
+    "question": "Name an item accepted in the standard Blacksmith's, Geologist's or Adventurer's Bundle.",
+    "category": "Mining",
+    "answers": [
+      {
+        "name": "Copper Bar",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Iron Bar",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Gold Bar",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Quartz",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Slime",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Bat Wing",
+        "aliases": [
+          "bat wings"
+        ],
+        "rarity": 2
+      },
+      {
+        "name": "Earth Crystal",
+        "aliases": [
+          "earth crystals"
+        ],
+        "rarity": 3
+      },
+      {
+        "name": "Frozen Tear",
+        "aliases": [
+          "frozen tears"
+        ],
+        "rarity": 3
+      },
+      {
+        "name": "Fire Quartz",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Solar Essence",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Void Essence",
+        "aliases": [],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Void Essence"
+  },
+  {
+    "id": 84,
+    "question": "Name a food in the cooking collection that starts with R.",
+    "category": "Cooking",
+    "answers": [
+      {
+        "name": "Rice Pudding",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Roots Platter",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Red Plate",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Rhubarb Pie",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Radish Salad",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Roasted Hazelnuts",
+        "aliases": [],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Roasted Hazelnuts"
+  },
+  {
+    "id": 85,
+    "question": "Name a food in the cooking collection that starts with T.",
+    "category": "Cooking",
+    "answers": [
+      {
+        "name": "Tortilla",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Triple Shot Espresso",
+        "aliases": [
+          "triple espresso"
+        ],
+        "rarity": 2
+      },
+      {
+        "name": "Trout Soup",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Tropical Curry",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Tom Kha Soup",
+        "aliases": [],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Tom Kha Soup"
+  },
+  {
+    "id": 86,
+    "question": "Name a cooking recipe that directly uses Apple, Apricot, Banana, Mango or Coconut as an ingredient.",
+    "category": "Cooking",
+    "answers": [
+      {
+        "name": "Fruit Salad",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Banana Pudding",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Cranberry Candy",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Tropical Curry",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Tom Kha Soup",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Mango Sticky Rice",
+        "aliases": [],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Mango Sticky Rice"
+  },
+  {
+    "id": 87,
+    "question": "Name a non-fruit tree grown from a distinct type of seed, excluding Green Rain Trees grown from Mossy Seeds.",
+    "category": "Farming",
+    "answers": [
+      {
+        "name": "Oak Tree",
+        "aliases": [
+          "oak"
+        ],
+        "rarity": 1
+      },
+      {
+        "name": "Maple Tree",
+        "aliases": [
+          "maple"
+        ],
+        "rarity": 2
+      },
+      {
+        "name": "Pine Tree",
+        "aliases": [
+          "pine"
+        ],
+        "rarity": 2
+      },
+      {
+        "name": "Mahogany Tree",
+        "aliases": [
+          "mahogany"
+        ],
+        "rarity": 3
+      },
+      {
+        "name": "Mushroom Tree",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Mystic Tree",
+        "aliases": [
+          "mystic"
+        ],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Mystic Tree"
+  },
+  {
+    "id": 88,
+    "question": "Name a personal loved gift of Abigail, excluding universally loved gifts.",
+    "category": "Gifts",
+    "answers": [
+      {
+        "name": "Amethyst",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Pumpkin",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Chocolate Cake",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Spicy Eel",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Pufferfish",
+        "aliases": [
+          "puffer fish",
+          "puffer"
+        ],
+        "rarity": 3
+      },
+      {
+        "name": "Blackberry Cobbler",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Banana Pudding",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Monster Compendium",
+        "aliases": [],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Monster Compendium"
+  },
+  {
+    "id": 89,
+    "question": "Name a personal loved gift of Sebastian, excluding universally loved gifts.",
+    "category": "Gifts",
+    "answers": [
+      {
+        "name": "Frozen Tear",
+        "aliases": [
+          "frozen tears"
+        ],
+        "rarity": 1
+      },
+      {
+        "name": "Sashimi",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Void Egg",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Obsidian",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Pumpkin Soup",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Frog Egg",
+        "aliases": [],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Frog Egg"
+  },
+  {
+    "id": 90,
+    "question": "Name a personal loved gift of Emily, excluding universally loved gifts.",
+    "category": "Gifts",
+    "answers": [
+      {
+        "name": "Amethyst",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Cloth",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Wool",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Ruby",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Emerald",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Jade",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Topaz",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Aquamarine",
+        "aliases": [
+          "aqua marine"
+        ],
+        "rarity": 3
+      },
+      {
+        "name": "Survival Burger",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Parrot Egg",
+        "aliases": [],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Parrot Egg"
+  },
+  {
+    "id": 91,
+    "question": "Name a personal loved gift of Elliott, excluding universally loved gifts.",
+    "category": "Gifts",
+    "answers": [
+      {
+        "name": "Lobster",
+        "aliases": [
+          "lobsters"
+        ],
+        "rarity": 1
+      },
+      {
+        "name": "Duck Feather",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Pomegranate",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Crab Cakes",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Squid Ink",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Tom Kha Soup",
+        "aliases": [],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Tom Kha Soup"
+  },
+  {
+    "id": 92,
+    "question": "Name a personal loved gift of Leah, excluding universally loved gifts.",
+    "category": "Gifts",
+    "answers": [
+      {
+        "name": "Salad",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Wine",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Goat Cheese",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Truffle",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Vegetable Medley",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Stir Fry",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Poppyseed Muffin",
+        "aliases": [
+          "poppy seed muffin"
+        ],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Poppyseed Muffin"
+  },
+  {
+    "id": 93,
+    "question": "Name a personal loved gift of Maru, excluding universally loved gifts.",
+    "category": "Gifts",
+    "answers": [
+      {
+        "name": "Battery Pack",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Strawberry",
+        "aliases": [
+          "strawberries"
+        ],
+        "rarity": 1
+      },
+      {
+        "name": "Diamond",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Cauliflower",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Gold Bar",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Iridium Bar",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Cheese Cauliflower",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Pepper Poppers",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Rhubarb Pie",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Dwarf Gadget",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Miner's Treat",
+        "aliases": [
+          "Miner’s Treat",
+          "Miners Treat"
+        ],
+        "rarity": 4
+      },
+      {
+        "name": "Radioactive Bar",
+        "aliases": [],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Radioactive Bar"
+  },
+  {
+    "id": 94,
+    "question": "Name a personal loved gift of Harvey, excluding universally loved gifts.",
+    "category": "Gifts",
+    "answers": [
+      {
+        "name": "Coffee",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Wine",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Pickles",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Truffle Oil",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Super Meal",
+        "aliases": [],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Super Meal"
+  },
+  {
+    "id": 95,
+    "question": "Name a personal loved gift of Linus, excluding universally loved gifts.",
+    "category": "Gifts",
+    "answers": [
+      {
+        "name": "Coconut",
+        "aliases": [
+          "coconuts"
+        ],
+        "rarity": 1
+      },
+      {
+        "name": "Cactus Fruit",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Yam",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Blueberry Tart",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Dish O' The Sea",
+        "aliases": [
+          "dish o the sea",
+          "Dish O’ The Sea"
+        ],
+        "rarity": 4
+      },
+      {
+        "name": "The Alleyway Buffet",
+        "aliases": [
+          "alleyway buffet"
+        ],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "The Alleyway Buffet"
+  },
+  {
+    "id": 96,
+    "question": "Name a personal loved gift of Willy, excluding universally loved gifts.",
+    "category": "Gifts",
+    "answers": [
+      {
+        "name": "Catfish",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Sturgeon",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Diamond",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Octopus",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Pumpkin",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Gold Bar",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Iridium Bar",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Sea Cucumber",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Mead",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Jewels Of The Sea",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "The Art O' Crabbing",
+        "aliases": [
+          "art of crabbing",
+          "The Art O’ Crabbing",
+          "The Art O Crabbing"
+        ],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "The Art O' Crabbing"
+  },
+  {
+    "id": 97,
+    "question": "Name a personal loved gift of Vincent, excluding universally loved gifts.",
+    "category": "Gifts",
+    "answers": [
+      {
+        "name": "Grape",
+        "aliases": [
+          "grapes"
+        ],
+        "rarity": 1
+      },
+      {
+        "name": "Pink Cake",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Snail",
+        "aliases": [
+          "snails"
+        ],
+        "rarity": 2
+      },
+      {
+        "name": "Cranberry Candy",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Ginger Ale",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Frog Egg",
+        "aliases": [],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Frog Egg"
+  },
+  {
+    "id": 98,
+    "question": "Name an artisan machine used to make artisan goods (from the artisan equipment category).",
+    "category": "Crafting",
+    "answers": [
+      {
+        "name": "Keg",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Preserves Jar",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Mayonnaise Machine",
+        "aliases": [
+          "mayo machine"
+        ],
+        "rarity": 1
+      },
+      {
+        "name": "Bee House",
+        "aliases": [
+          "beehouse"
+        ],
+        "rarity": 2
+      },
+      {
+        "name": "Cheese Press",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Cask",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Loom",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Oil Maker",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Fish Smoker",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Dehydrator",
+        "aliases": [],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Dehydrator"
+  },
+  {
+    "id": 99,
+    "question": "Name a cooked dish that is itself a direct ingredient in another cooking recipe.",
+    "category": "Cooking",
+    "answers": [
+      {
+        "name": "Bread",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Fried Egg",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Hashbrowns",
+        "aliases": [
+          "hash browns"
+        ],
+        "rarity": 3
+      },
+      {
+        "name": "Pancakes",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Tortilla",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Omelet",
+        "aliases": [
+          "omelette"
+        ],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Omelet"
+  },
+  {
+    "id": 100,
+    "question": "Name an item reward for a monster eradication goal, excluding Marlon's phone number.",
+    "category": "Combat",
+    "answers": [
+      {
+        "name": "Slime Charmer Ring",
+        "aliases": [],
+        "rarity": 1
+      },
+      {
+        "name": "Burglar's Ring",
+        "aliases": [
+          "Burglar’s Ring",
+          "Burglars Ring"
+        ],
+        "rarity": 1
+      },
+      {
+        "name": "Vampire Ring",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Napalm Ring",
+        "aliases": [],
+        "rarity": 2
+      },
+      {
+        "name": "Crabshell Ring",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Savage Ring",
+        "aliases": [],
+        "rarity": 3
+      },
+      {
+        "name": "Hard Hat",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Arcane Hat",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Knight's Helmet",
+        "aliases": [
+          "Knight’s Helmet",
+          "Knights Helmet"
+        ],
+        "rarity": 4
+      },
+      {
+        "name": "Insect Head",
+        "aliases": [],
+        "rarity": 4
+      },
+      {
+        "name": "Skeleton Mask",
+        "aliases": [],
+        "rarity": 4
+      }
+    ],
+    "stardellion": "Skeleton Mask"
+  }
+]
